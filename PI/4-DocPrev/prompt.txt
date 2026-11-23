@@ -1,0 +1,5 @@
+pandoc 4-DocPrev/4-DocPrev.md -o plan.pdf \
+        --from markdown --template eisvogel --pdf-engine=xelatex \
+        --lua-filter=4-DocPrev/br.lua \
+        -V mainfont="Liberation Sans" -V monofont="DejaVu Sans Mono" \
+        -V colorlinks=true -V papersize=a4
